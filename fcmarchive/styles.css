@@ -1,0 +1,222 @@
+@import url('https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css');
+
+* { padding: 0; margin: 0;}
+
+.main-content {
+    width: fit-content;
+    height: fit-content;
+    overflow: hidden;
+    padding: 16px;
+    padding-top: 0px;
+    align-items: center;
+    justify-content: center;
+    font-family: 'NanumSquare';
+}
+
+ul {
+    list-style: none;
+}
+
+.inputs {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    margin-bottom: 4px;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.div-sel {
+    padding: 8px;
+}
+
+#capture {
+    width: 256px;
+    height: 256px;
+    cursor: pointer;
+    position: relative;
+}
+
+.img-div {
+    width: 256px;
+    height: 256px;
+    z-index: 1;
+}
+
+#card-img {
+    width: 256px;
+    height: 256px;
+    object-fit: contain;
+}
+
+.card-anim {
+    width: 256px;
+    height: 256px;
+    z-index: -1;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-player-list {
+    width: fit-content;
+    z-index: 1;
+}
+
+#player-search {
+    width: 100%;
+    height: 40px;
+    background: lightgray;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 1;
+}
+
+.search-list {
+    width: fit-content;
+    height: 150px;
+    overflow-y: auto;
+    list-style: none;
+    display: none;
+    position: absolute;
+    z-index: 1;
+}
+
+.search-list > li {
+    width: 400px;
+    height: auto;
+    background: rgb(240, 240, 240);
+    padding: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: 'NEXON-Lv2-Gothic';
+    text-align: left;
+}
+
+.search-list > li > img {
+    vertical-align: middle;
+    margin: 2px;
+    object-fit: contain;
+}
+
+.search-list > li:nth-child(2n) {
+    background: rgb(226, 226, 226);
+}
+
+.search-list > li:hover {
+    background: darkgray;
+}
+
+#inputTxt {
+    width: fit-content;
+    height: 40px;
+}
+
+.btn {
+    width: 60px;
+    height: 40px;
+    margin: 8px;
+}
+
+.card-table tr td img {
+    width: 50px;
+}
+
+.div-list {
+    height: 100%;
+    overflow-y: auto;
+}
+
+.card-table {
+    border-spacing: 10px;
+    text-align: center;
+}
+
+.card-table th, td {
+    padding: 8px;
+    border: 1px solid black;
+}
+
+.div-info {
+    width: fit-content;
+    height: 100%;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.div-ul {
+    width: 100%;
+    height: fit-content;
+    border-radius: 10px;
+    font-family: 'NanumSquare'
+}
+
+.close {
+    width: 100%;
+    text-align: center;
+    color: red;
+    font-size: 15px;
+}
+
+th {
+    background: rgb(239, 239, 239);
+}
+
+td.soon {
+    background: lightyellow;
+}
+
+.info {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    position: absolute;
+    margin-left: -30px;
+}
+
+.info > img {
+    width: 24px;
+}
+
+.popup-area {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: rgba(0, 0, 0, 0.25);
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    z-index: 999;
+    display: none;
+}
+
+.div-popup {
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    background: white;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0px 1px 3px 2px rgba(0, 0, 0, 0.25);
+    float: top;
+    position: fixed;
+    left: 30%;
+    top: 20%;
+}
+
+.popup-list {
+    height: 230px;
+    overflow-y: scroll;
+}
+
+.btnClose {
+    position: absolute;
+    right: 0;
+}

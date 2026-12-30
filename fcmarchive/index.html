@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>FC 모바일 아카이브</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta property="og:title" content="FC 모바일 아카이브">
+        <meta property="og:description" content="FC 모바일 아카이브">
+        <meta property="og:image" content="./images/2022_new_indvel.png">
+        <script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src = "https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+        <link href='https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css' rel="stylesheet" />
+        <link rel="stylesheet" href="styles.css">
+        <script src="./scripts/main.js" defer></script>
+        <script src="./scripts/animateSprite.js"></script>
+        <script src="./resources/card_colors_260811.js"></script>
+    </head>
+    <body oncontextmenu="return false" ondragstart="return false" onselectstart="return false">
+        <div class="main-content">
+            <div class="div-sel">
+                <select class="form-select" id="type-select" aria-label="데이터 타입 선택">
+                    <option value="latest" selected>최신</option>
+                    <option value="old">구버전</option>
+                </select>
+            </div>
+            <div class="inputs">
+                <input type="text" class="form-control" id="inputTxt" placeholder="시즌/클래스명 입력" onkeypress="checkEnter();" />
+                <input type="button" class="btn btn-primary adder" id="btnSearch" value="검색" onclick="searchSeason();"/>
+            </div>
+            <div class="div-player-list">
+                <ul class="search-list" id="player-list">
+
+                </ul>
+            </div>
+            <div id="capture">
+                <div class="img-div">
+                    <div class="card-anim">
+                        <canvas id="cardCanvas" width="256" height="256"></canvas>
+                    </div>
+                    <img id="card-img"/>
+                </div>
+            </div>
+            <div class="inputs">
+                <input type="button" class="btn btn-primary adder" id="btnDownload" style="width:fit-content;" value="스프라이트 다운로드" onclick="downloadSprite();"/>
+            </div>
+        </div>
+    </body>
+</html>
