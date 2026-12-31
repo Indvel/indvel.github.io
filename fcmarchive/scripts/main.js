@@ -102,9 +102,9 @@ function updateCardSpriteData(img, scale, spW, spH, spX, spY, maxFr, dX, dY) {
 
 $('#type-select').on('change', function() {
     sel = $('#type-select option:selected').val();
-    if(sel == "latest") {
+    if(sel == "data1") {
         getJson("https://fco.vod.nexoncdn.co.kr/jade_assets/card_colors/card_colors.json");
-    } else if(sel == "old") {
+    } else if(sel == "data2") {
         json = [...cardColors];
     }
 });
