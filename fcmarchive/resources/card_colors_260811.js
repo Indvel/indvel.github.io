@@ -23076,112 +23076,112 @@ const cardColors = [
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_HND_STATIC"
+    "imgName": "backgrounds_27_B_T5_HND_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_HND",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_HND_STATIC"
+    "imgName": "backgrounds_27_B_T6_HND_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_SH",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_SH_STATIC"
+    "imgName": "backgrounds_27_B_T5_SH_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_SH",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_SH_STATIC"
+    "imgName": "backgrounds_27_B_T6_SH_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_RC",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_RC_STATIC"
+    "imgName": "backgrounds_27_B_T6_RC_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_DLYB",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_DLYB_STATIC"
+    "imgName": "backgrounds_27_B_T5_DLYB_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_DLYB",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_DLYB_STATIC"
+    "imgName": "backgrounds_27_B_T6_DLYB_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_DLYB_C",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_DLYB_C_STATIC"
+    "imgName": "backgrounds_27_B_T5_DLYB_C_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_DLYB_C",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_DLYB_C_STATIC"
+    "imgName": "backgrounds_27_B_T6_DLYB_C_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_ZJ",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_ZJ_STATIC"
+    "imgName": "backgrounds_27_B_T5_ZJ_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_CQTLL",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_CQTLL_STATIC"
+    "imgName": "backgrounds_27_B_T5_CQTLL_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_CQTLL",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_CQTLL_STATIC"
+    "imgName": "backgrounds_27_B_T6_CQTLL_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_SHHG",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_SHHG_STATIC"
+    "imgName": "backgrounds_27_B_T5_SHHG_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_SHHG",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_SHHG_STATIC"
+    "imgName": "backgrounds_27_B_T6_SHHG_STATIC"
   },
   {
     "class": "playercardui_csl27_T5_YN",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T5_YN_STATIC"
+    "imgName": "backgrounds_27_B_T5_YN_STATIC"
   },
   {
     "class": "playercardui_csl27_T6_YN",
     "ovr": null,
     "pos": null,
     "name": null,
-    "imgName": "backgrounds_27_B_CSL27_T6_YN_STATIC"
+    "imgName": "backgrounds_27_B_T6_YN_STATIC"
   },
   {
     "class": "playercardui_KLEAGUE26_COMMON",
