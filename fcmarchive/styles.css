@@ -31,6 +31,10 @@ ul {
     padding: 8px;
 }
 
+.div-info {
+    padding: 4px;
+}
+
 #capture {
     width: 256px;
     height: 256px;

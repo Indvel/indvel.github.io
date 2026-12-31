@@ -42,6 +42,7 @@ function getList(data) {
             cancelAnimationFrame(cardFrame);
             updateCardSpriteData(cardImg, 1, 256, 256, 0, 0, 45, 7, 7);
             animateCard();
+            $('.info-text').text(json[idx].imgName.split("_STATIC")[0]);
         }
         list.appendChild(li);
     });
@@ -69,6 +70,7 @@ function searchSeason() {
         var list = document.querySelector('#player-list');
         list.innerHTML = "";
         $('#player-list').css({display: 'none'});
+        $('.info-text').text("");
     }
 }
 
