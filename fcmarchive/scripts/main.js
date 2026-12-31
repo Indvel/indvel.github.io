@@ -43,7 +43,7 @@ function getList(data) {
             cancelAnimationFrame(cardFrame);
             updateCardSpriteData(cardImg, 1, 256, 256, 0, 0, 45, 7, 7);
             animateCard();
-            $('.info-text').text(json[idx].imgName);
+            $('.info-text').text(json[idx].imgName.replace("_STATIC", "_LOOP"));
         }
         list.appendChild(li);
     });
