@@ -31,18 +31,19 @@ function getList(data) {
         var li = document.createElement("li");
         li.setAttribute("class", "list");
         li.setAttribute("idx", i);
+        li.setAttribute("end", e.imgName.split("_STATIC")[1]);
         if(e.imgName != null) {
             li.innerHTML = '<td><b>' + e.imgName.split("_STATIC")[0] + '</b></td>';
         }
         li.onclick = function(e) {
-            idx = json.findIndex(e => e.imgName == this.innerHTML.split("<b>")[1].split("</b>")[0] + "_STATIC");
+            idx = json.findIndex(e => e.imgName == this.innerHTML.split("<b>")[1].split("</b>")[0] + "_STATIC" + this.getAttribute("end"));
             $('#player-list').css({display: 'none'});
             var cardImg = document.createElement("img");
-            cardImg.src = "https://fco.vod.nexoncdn.co.kr/jade_assets/content/player/loop/" + json[idx].imgName.split("_STATIC")[0] + "_LOOP.png";
+            cardImg.src = "https://fco.vod.nexoncdn.co.kr/jade_assets/content/player/loop/" + json[idx].imgName.replace("_STATIC", "_LOOP") + ".png";
             cancelAnimationFrame(cardFrame);
             updateCardSpriteData(cardImg, 1, 256, 256, 0, 0, 45, 7, 7);
             animateCard();
-            $('.info-text').text(json[idx].imgName.split("_STATIC")[0]);
+            $('.info-text').text(json[idx].imgName);
         }
         list.appendChild(li);
     });
@@ -110,6 +111,6 @@ $('#type-select').on('change', function() {
 
 function downloadSprite() {
     if(idx != -1) {
-        window.open("https://fco.vod.nexoncdn.co.kr/jade_assets/content/player/loop/" + json[idx].imgName.split("_STATIC")[0] + "_LOOP.png", '_blank');
+        window.open("https://fco.vod.nexoncdn.co.kr/jade_assets/content/player/loop/" + json[idx].imgName.replace("_STATIC", "_LOOP") + ".png", '_blank');
     }
 }
